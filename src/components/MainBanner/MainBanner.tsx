@@ -1,12 +1,8 @@
 import './MainBanner.css'
 import introVideo from '../../assets/images/pdsc_intro.mp4'
+import { scrollToSection } from "../../utils/scrollToSection";
 
-const scrollToSection = (sectionDataAttribute:string) => {
-  const element = document.querySelector(`[data-section="${sectionDataAttribute}"]`);
-  if (element) {
-    element.scrollIntoView({ behavior: 'smooth' });
-  }
-};
+
 
 export default function MainBanner() {
     return (

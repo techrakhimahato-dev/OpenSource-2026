@@ -2,6 +2,7 @@ import './Navbar.css'
 import logo from '../../assets/images/Alt.png'
 import { useEffect, useState } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
+import { scrollToSection } from "../../utils/scrollToSection";
 
 export default function Navbar() {
   const [isActive,setIsActive] = useState(true);

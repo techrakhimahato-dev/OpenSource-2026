@@ -1,6 +1,7 @@
 import './Features.css'
 import { useState } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
+import { scrollToSection } from "../../utils/scrollToSection";
 // import $ from 'jquery'
 
 export default function Features() {
@@ -17,16 +18,7 @@ export default function Features() {
 //     }
 //   );
 //     }, []);
-    const scrollToSection = (sectionDataAttribute:string) => {
-      if (locator.pathname !== '/') {
-        navigator('/');
-        return;
-      }
-      const element = document.querySelector(`[data-section="${sectionDataAttribute}"]`);
-      if (element) {
-        element.scrollIntoView({ behavior: 'smooth' });
-      }
-    };
+  
     return (
         <section className="features">
       <div className="container">
@@ -49,9 +41,6 @@ export default function Features() {
                     Science, Machine Learning, Designing, but also on other
                     related topics..
                   </p>
-                  <div className="scroll-to-section">
-                    <a onClick={()=>scrollToSection('section2')}>More Info.</a>
-                  </div>
                 </div>
               </div>
             </div>

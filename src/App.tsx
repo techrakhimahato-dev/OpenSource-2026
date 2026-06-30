@@ -21,6 +21,7 @@ import PastBootcamps from './components/PastBootcamps/PastBootcamps'
 import ReachOut from './components/ReachOut/ReachOut'
 import Footer from './components/Footer/Footer'
 import { useEffect } from 'react'
+import { scrollToSection } from "./utils/scrollToSection";
 
 const scrollToSection = (sectionDataAttribute:string) => {
   const element = document.querySelector(`[data-section="${sectionDataAttribute}"]`);
@@ -29,12 +30,7 @@ const scrollToSection = (sectionDataAttribute:string) => {
   }
 };
 
-function App({moveToSection}:{moveToSection:string}) {
-  useEffect(()=>{
-    window.onload = () => {
-      scrollToSection(moveToSection);
-    }
-  },[])
+
   return (
     <>
       <Navbar />
